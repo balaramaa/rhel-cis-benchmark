@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using these metadata."
 type: software
 title: "rhel-cis-benchmark: an Ansible implementation of CIS Benchmark hardening for Red Hat Enterprise Linux 8, 9 and 10"
-version: 1.0.4
+version: 1.0.5
 date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/balaramaa/rhel-cis-benchmark"
@@ -10,7 +10,7 @@ url: "https://github.com/balaramaa/rhel-cis-benchmark"
 authors:
   - family-names: Alti
     given-names: Balaramakrishna
-    orcid: "https://orcid.org/my-orcid?orcid=0009-0003-1561-4582"
+    orcid: "https://orcid.org/0009-0003-1561-4582"
 keywords:
   - security compliance
   - configuration hardening
