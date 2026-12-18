@@ -1,5 +1,7 @@
 # CIS Benchmark for RHEL 8, RHEL 9 and RHEL 10 — Ansible Hardening Playbook
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25389465.svg)](https://doi.org/10.5281/zenodo.25389465)
+
 An independent, open-source implementation for applying CIS Benchmark-related hardening settings to Red Hat Enterprise Linux 8, 9 and 10, with intended support for Rocky Linux, AlmaLinux and Oracle Linux of the corresponding major versions.
 
 The project provides an OS-major-version entry script, version-specific configuration, selectable profiles, and control exclusions. The author-reported lab testing below covers RHEL only; it does not establish testing of every compatible distribution or profile.
