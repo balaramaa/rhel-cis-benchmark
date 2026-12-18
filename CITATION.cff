@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "rhel-cis-benchmark: an Ansible implementation of CIS Benchmark hardening for Red Hat Enterprise Linux 8, 9 and 10"
+version: 1.0.4
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/balaramaa/rhel-cis-benchmark"
+url: "https://github.com/balaramaa/rhel-cis-benchmark"
+authors:
+  - family-names: Alti
+    given-names: Balaramakrishna
+    orcid: "https://orcid.org/my-orcid?orcid=0009-0003-1561-4582"
+keywords:
+  - security compliance
+  - configuration hardening
+  - CIS Benchmark
+  - Red Hat Enterprise Linux
+  - Ansible
+  - OpenSCAP
+  - infrastructure as code
+abstract: >-
+  An independent, open-source Ansible implementation for applying CIS
+  Benchmark-related hardening settings to Red Hat Enterprise Linux 8, 9
+  and 10, with intended support for the corresponding major versions of
+  Rocky Linux, AlmaLinux and Oracle Linux. The project provides an
+  OS-major-version entry script that dispatches on VERSION_ID, per-version
+  roles and settings, selectable Level 1, Level 2 and workstation profiles,
+  control and section exclusions, a fleet-mode playbook for multi-host
+  execution, and a JSON report of applied controls and items requiring
+  manual attention. Control inventories cover 322 controls for the CIS RHEL
+  8 Benchmark v4.0.0, 352 for the CIS RHEL 9 Benchmark v3.0.0, and 328 for
+  the CIS RHEL 10 Benchmark v1.0.1. These counts describe the project's
+  control inventory rather than an independently verified count of
+  remediated or passing checks. The project is not affiliated with or
+  endorsed by the Center for Internet Security.
